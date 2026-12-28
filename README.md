@@ -3,8 +3,9 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2000&pause=1000&random=true&width=1100&height=55&lines=Electronics+%26+Communication+Engineering+Student;Python+%26+C+Developer;WEEB+Developer;Linux+Enthusiast" alt="Typing SVG" /></a>
 </br>
 
-<img src="assets\images\Goku-Coding-Night.gif" alt="App Demo" width = 700>
-</br>
+<p align="center">
+  <img src="assets\images\Goku-Coding-Night.gif" width="100%" alt="RipperdocNiladri" />
+</p>
 
 <div>
   
